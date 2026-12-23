@@ -1,0 +1,72 @@
+SPROKKEL LICENSE
+
+Version 1, 23 December 2026
+
+Copyright (c) 2026 Cyberdelia
+
+
+Sprokkel is free to use, at home and at work. It is not open source: the
+rights in the app stay with Cyberdelia. By using Sprokkel you agree to the
+rules below. They apply to every version that comes without other terms.
+
+
+1. WHAT YOU MAY DO
+
+You may install and use Sprokkel free of charge, for private and for business
+use, on as many Macs as you like. You may keep copies as a backup, and pass
+copies on within your own household or organization.
+
+
+2. WHAT YOU MAY NOT DO
+
+You may not:
+
+- sell, rent or ask money for Sprokkel;
+- offer Sprokkel for download yourself, or make it part of another product.
+  Please link to the official page instead:
+  https://github.com/cyberdeliaAI/sprokkel-releases
+  A package manager such as Homebrew may point to the download on that page;
+- change Sprokkel, spread a changed version, or take the app apart, except
+  where the law gives you that right;
+- use the name or the icon in a way that suggests that something else is
+  Sprokkel or comes from its maker.
+
+
+3. COLLECT ONLY WHAT YOU MAY
+
+Pictures and other files on websites usually belong to someone. You are
+responsible for what you download with Sprokkel and for what you do with it.
+Respect the rights of the makers, the privacy of the people in the pictures
+and the rules of the websites you visit.
+
+
+4. WHAT YOU COLLECT AND MAKE
+
+This license gives Cyberdelia no rights to the files you download, your
+projects or the rules you write. It does not give you any rights to files of
+others either.
+
+
+5. PARTS MADE BY OTHERS
+
+Sprokkel contains parts made by others. They have their own licenses, listed
+in "Third-Party Notices". This license does not limit any right that those
+licenses give you.
+
+
+6. NO WARRANTY
+
+Sprokkel is provided as it is, without any warranty. It can miss files, and a
+website can change, refuse it or block you. You use Sprokkel at your own risk.
+Keep your own backups. As far as the law allows, Cyberdelia is not liable for
+any damage that comes from using Sprokkel or from not being able to use it,
+including the loss of data. Rights that the law gives you and that cannot be
+taken away stay in place.
+
+
+7. CHANGES AND END
+
+A later version of Sprokkel may come with other terms. They do not change the
+terms of a version you already have. If you break the rules of this license,
+your permission ends and you must remove Sprokkel. Your projects and files stay
+where they are.
